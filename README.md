@@ -1,3 +1,4 @@
+HEAD
 # Desafío de IA - Nivel 1
 
 ##  Objetivo
@@ -17,3 +18,7 @@ def eliminar_duplicados(lista):
     return resultado
 
 print(eliminar_duplicados([1,2,2,3,4,4,5]))
+
+# desafio-ia-nivel1
+“Eliminación de duplicados”
+
